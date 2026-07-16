@@ -1,4 +1,4 @@
-const bcrypt = require('bcrypt');
+const bcrypt = require('bcryptjs');
 const admin = require('../config/firebase');
 const User = require('../models/User');
 
